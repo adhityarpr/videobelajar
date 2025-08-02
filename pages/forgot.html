@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lupa Password - videobelajar</title>
+  <link rel="stylesheet" href="../styles/auth.css">
+</head>
+
+<body class="body">
+  <header>
+    <div class="header-container">
+      <img src="../images/logo.png" alt="Logo VideoBelajar" class="logo-img">
+    </div>
+  </header>
+  <main>
+    <div class="form-container">
+      <h1>Lupa Password</h1>
+      <p class="subtitle">Masukkan email akunmu untuk reset password.</p>
+      <form>
+        <label for="email">E-Mail <span class="required">*</span></label>
+        <input type="email" id="email" name="email" required>
+        <button type="submit" class="btn-login">Kirim Link Reset</button>
+        <button type="button" class="btn-register" id="btnBack">Kembali ke Login</button>
+      </form>
+    </div>
+  </main>
+  <script>
+    const btnBack = document.getElementById('btnBack');
+    btnBack.addEventListener('click', function () {
+      window.location.href = '../index.html';
+    });
+  </script>
+</body>
+
+</html>
